@@ -1,0 +1,13 @@
+body{
+    background-color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 30bx;
+    text-align: center;
+}
+
+h1{
+        color: rgb(89, 0, 255);
+    }
+h2{
+        color: #ff0000;
+    } 
